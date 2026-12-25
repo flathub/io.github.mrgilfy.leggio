@@ -58,5 +58,5 @@ modules:
       - make install PREFIX=/app
     sources:
       - type: archive
-        url: https://github.com/MrGilfy/leggio/releases/download/v0.4.4/leggio-0.4.4.tar.gz
-        sha256: 85f43bd4e34546f6460ad60e9c253c193a3f95bae053f5a9eed272d215d463fd
+        url: https://github.com/MrGilfy/leggio/releases/download/v0.4.5/leggio-0.4.5.tar.gz
+        sha256: e0caead65b1d6434d0b1ca7984e2798a20341c34e354ed130a934414b8023f75
